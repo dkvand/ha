@@ -37,6 +37,9 @@ Begge virker. Vælg den, du har lyst til.
 | | **Google Antigravity** | **Claude (appen)** |
 |---|---|---|
 | Ser ud som | Et program med vinduer og knapper | Et program med en chat (fanen **Code**) |
+| Login | Din Google-konto (gratis at starte) | Kræver Claude Pro eller højere (gratis-kontoen kan ikke bruge **Code**) |
+| Pris | Gratis at starte — [Google AI-planer](https://one.google.com/about/google-ai-plans/) | Betalt abonnement — [Claude-planer](https://claude.com/pricing) |
+| Anbefalet hvis | Du bruger Google til alt | Du allerede betaler for Claude |
 | Login | Din Google-konto | Din Claude-konto |
 | Pris | Gratis plan med en ugentlig kvote. Mere med Google AI Pro/Ultra ([priser](https://antigravity.google/pricing)) | Kræver Claude Pro eller højere: gratis-kontoen kan ikke bruge **Code** ([priser](https://claude.com/pricing)) |
 | MCP (styrer huset direkte) | Ja | Ja |
